@@ -1,7 +1,7 @@
       *-----------------------
        IDENTIFICATION DIVISION.
       *-----------------------
-       PROGRAM-ID.    ODS000C
+       PROGRAM-ID.    ODS000C.
       * Re-written to convert comp-3 to nums.
       *--------------------
        ENVIRONMENT DIVISION.

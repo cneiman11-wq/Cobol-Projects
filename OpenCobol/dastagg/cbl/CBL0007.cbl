@@ -1,7 +1,7 @@
       *-----------------------
        IDENTIFICATION DIVISION.
       *-----------------------
-       PROGRAM-ID.    CBL0007
+       PROGRAM-ID.    CBL0007.
       *--------------------
        ENVIRONMENT DIVISION.
       *--------------------
