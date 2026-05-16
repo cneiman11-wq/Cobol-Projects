@@ -320,7 +320,7 @@
               ADD +1 TO FD-ACCTREC-Record-Cnt
            ELSE
               IF WS-ACCTREC-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 5000-Read-ACCTREC"
                  DISPLAY "Read ACCTREC Failed."

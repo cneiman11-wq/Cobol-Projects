@@ -456,7 +456,7 @@
                ADD 1 TO WS-Fin-1-Record-Cnt
            ELSE
               IF WS-RFPIN-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 5100-Read-RFPIN"
                  DISPLAY "Read PFPIN Failed."
@@ -468,7 +468,7 @@
        6000-Write-Proposal.
            WRITE PRP-Record.
            IF WS-Proposal-Okay
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               DISPLAY "** ERROR **"
               DISPLAY "WRITE PROPOSAL Failed."

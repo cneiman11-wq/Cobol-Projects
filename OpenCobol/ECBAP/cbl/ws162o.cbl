@@ -288,7 +288,7 @@
              SET WS-Type-IDX UP BY +1 
            ELSE
               IF WS-InsType-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 1015-Load-Type"
                  DISPLAY "Read INSTYPE Failed."
@@ -391,7 +391,7 @@
                ADD +1 TO FD-INFile-Record-Cnt
            ELSE
               IF WS-INFile-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 5100-Read-INFILE"
                  DISPLAY "Read PFPIN Failed."
@@ -406,7 +406,7 @@
            WRITE FD-OutFile-Patient-Record.
            ADD +1 TO FD-OutFile-Record-Cnt.
            IF WS-OutFile-Good
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               DISPLAY "** ERROR **"
               DISPLAY "WRITE Patient OutFile Failed."
@@ -473,7 +473,7 @@
            WRITE FD-ErrFile-Patient-Record.
            ADD +1 TO FD-ErrFile-Record-Cnt
            IF WS-ErrFile-Okay
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               DISPLAY "** ERROR **"
               DISPLAY "WRITE ErrFile Failed."

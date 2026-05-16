@@ -138,7 +138,7 @@
               SET WS-T1-IDX UP BY +1 
            ELSE
               IF WS-TABLOAD-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 1015-TABLOAD"
                  DISPLAY "Read TABLOAD Failed."
