@@ -2,7 +2,6 @@
        IDENTIFICATION DIVISION.
       *-----------------------
        PROGRAM-ID.    ODS000C
-       AUTHOR.        Otto B. Fun.
       * Re-written to convert comp-3 to nums.
       *--------------------
        ENVIRONMENT DIVISION.

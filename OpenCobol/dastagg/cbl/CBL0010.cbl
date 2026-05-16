@@ -2,7 +2,6 @@
        IDENTIFICATION DIVISION.
       *-----------------------
        PROGRAM-ID.    CBL0010
-       AUTHOR.        Otto B. Computational.
       *--------------------
        ENVIRONMENT DIVISION.
       *--------------------

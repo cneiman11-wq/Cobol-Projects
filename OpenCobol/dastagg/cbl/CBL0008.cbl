@@ -2,7 +2,6 @@
        IDENTIFICATION DIVISION.
       *-----------------------
        PROGRAM-ID.    CBL0008
-       AUTHOR.        Otto B. Mathwiz.
       *--------------------
        ENVIRONMENT DIVISION.
       *--------------------

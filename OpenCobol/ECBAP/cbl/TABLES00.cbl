@@ -3,14 +3,9 @@
       *
       * ***************************************************
       * **************************************************
-       INSTALLATION.  IBM.
-       DATE-WRITTEN.  01-01-2009.
-       DATE-COMPILED. 01-01-2009.
        SECURITY.   NONE.
        ENVIRONMENT DIVISION.
        CONFIGURATION SECTION.
-       SOURCE-COMPUTER.   IBM.
-       OBJECT-COMPUTER.   IBM.
        INPUT-OUTPUT SECTION.
        FILE-CONTROL.
            SELECT EMPLOYEE-FILE   ASSIGN TO UT-S-EMPFILE

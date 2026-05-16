@@ -2,7 +2,6 @@
        IDENTIFICATION DIVISION.
       *-----------------------
        PROGRAM-ID.    CBL0004
-       AUTHOR.        Otto B. Formatted
       *--------------------
        ENVIRONMENT DIVISION.
       *--------------------
