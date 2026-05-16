@@ -1,15 +1,9 @@
        IDENTIFICATION DIVISION.
        PROGRAM-ID.  HOSPEDIT.
-       AUTHOR. JON SAYLES.
-       INSTALLATION. COBOL DEV Center.
-       DATE-WRITTEN. 01/01/08.
-       DATE-COMPILED. 01/01/08.
        SECURITY. NON-CONFIDENTIAL.
 
        ENVIRONMENT DIVISION.
        CONFIGURATION SECTION.
-       SOURCE-COMPUTER. IBM-390.
-       OBJECT-COMPUTER. IBM-390.
        INPUT-OUTPUT SECTION.
        FILE-CONTROL.
            SELECT INFILE
@@ -215,9 +209,10 @@
            READ INFILE INTO WS-INPUT-REC
                AT END
                MOVE 'N' TO MORE-RECORDS-SW
-               GO TO 000-EXIT
-           END-READ
-           ADD +1 TO RECORDS-READ.
+           END-READ.
+           IF NOT NO-MORE-RECORDS
+              ADD +1 TO RECORDS-READ
+           END-IF.
            DISPLAY "INREC " IN-REC.
            DISPLAY "WS REC" WS-INPUT-REC.
       *****
@@ -244,13 +239,13 @@
            ELSE
                MOVE WS-INPUT-REC TO ERR-REC
                WRITE ERR-REC
-           ADD +1 TO ERROR-RECS
-           READ INFILE INTO WS-INPUT-REC
+               ADD +1 TO ERROR-RECS
+               READ INFILE INTO WS-INPUT-REC
                    AT END MOVE "N" TO MORE-RECORDS-SW
-                   GO TO 100-EXIT
-           END-READ
-              ADD +1 TO RECORDS-READ
-              GO TO 100-EXIT
+               END-READ
+               IF NOT NO-MORE-RECORDS
+                  ADD +1 TO RECORDS-READ
+               END-IF
            END-IF
 
       ************************************************************************
@@ -307,9 +302,10 @@
 
            READ INFILE INTO WS-INPUT-REC
                AT END MOVE "N" TO MORE-RECORDS-SW
-               GO TO 100-EXIT
-           END-READ
-           ADD +1 TO RECORDS-READ.
+           END-READ.
+           IF NOT NO-MORE-RECORDS
+              ADD +1 TO RECORDS-READ
+           END-IF.
        100-EXIT.
            EXIT.
 

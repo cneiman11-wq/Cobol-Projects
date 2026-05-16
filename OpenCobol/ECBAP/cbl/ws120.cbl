@@ -322,7 +322,7 @@
               ADD 1 TO WS-INSClaim-Record-Cnt
            ELSE
               IF WS-INSClaim-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 5100-Read-INSClaim"
                  DISPLAY "Read INSCLAIM Failed."

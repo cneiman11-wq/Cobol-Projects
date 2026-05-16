@@ -191,7 +191,7 @@
               SET WS-Emp-IDX UP BY +1 
            ELSE
               IF WS-EMPLOYEE-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 1015-EMPLOYEE"
                  DISPLAY "Read EMPLOYEE Failed."
@@ -268,7 +268,7 @@
               SET WS-Student-IDX UP BY +1 
            ELSE
               IF WS-STCOURS-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 1115-STCOURS"
                  DISPLAY "Read STCOURS Failed."

@@ -337,7 +337,7 @@
               ADD +1 TO FD-STCOURS-Record-Cnt
            ELSE
               IF WS-STCOURS-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 5000-Read-STCOURS"
                  DISPLAY "Read STCOURS Failed."

@@ -134,7 +134,7 @@
               ADD +1 TO SD-SORTFile-Record-Cnt
            ELSE
               IF WS-SORTFile-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 8000-Return-SortFile"
                  DISPLAY "Return SORTFile Failed."

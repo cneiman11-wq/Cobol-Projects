@@ -270,7 +270,7 @@
               END-ADD
            ELSE
               IF WS-TL-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 1015-TABLOAD"
                  DISPLAY "Read TABLOAD Failed."

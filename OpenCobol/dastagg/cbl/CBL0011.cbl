@@ -1,8 +1,7 @@
       *-----------------------
        IDENTIFICATION DIVISION.
       *-----------------------
-       PROGRAM-ID.    CBL0010
-       AUTHOR.        Otto B. Intrisic.
+       PROGRAM-ID.    CBL0010.
       *--------------------
        ENVIRONMENT DIVISION.
       *--------------------

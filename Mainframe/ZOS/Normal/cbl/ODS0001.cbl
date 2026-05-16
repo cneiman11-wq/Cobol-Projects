@@ -102,10 +102,10 @@
               AT END SET WS-AcctRec-EOF TO TRUE
            END-READ.
            IF WS-AcctRec-Good
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               IF WS-AcctRec-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 5000-Read-INFILE"
                  DISPLAY "Read INFILE Failed."
@@ -118,7 +118,7 @@
            WRITE FD-PRINT-REC.
 
            IF WS-AcctRpt-Good
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               DISPLAY "** ERROR **"
               DISPLAY "WRITE Accout Report Failed."

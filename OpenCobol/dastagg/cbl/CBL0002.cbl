@@ -1,8 +1,7 @@
       *-----------------------
        IDENTIFICATION DIVISION.
       *-----------------------
-       PROGRAM-ID.    CBL0001
-       AUTHOR.        Otto B. Fun.
+       PROGRAM-ID.    CBL0001.
       *--------------------
        ENVIRONMENT DIVISION.
       *--------------------

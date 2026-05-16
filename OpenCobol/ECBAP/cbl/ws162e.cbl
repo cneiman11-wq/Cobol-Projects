@@ -362,7 +362,7 @@
              SET WS-Type-IDX UP BY +1
            ELSE
               IF WS-InsType-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 1015-Load-Type"
                  DISPLAY "Read INSTYPE Failed."
@@ -509,12 +509,12 @@
                  FD-INFile-Patient-Ins-Type
               WHEN WS-Type(WS-Type-IDX) =
                  FD-INFile-Patient-Ins-Type
-                 NEXT SENTENCE
+                 CONTINUE
            END-SEARCH.
 
        2182-Validate-Patient-Type.
            IF FD-INFile-Patient-V-Type
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               SET WS-INFile-InValid TO TRUE
               DISPLAY "Patient Type was not valid: "
@@ -524,7 +524,7 @@
        2183-Validate-Network.
            IF FD-INFile-Patient-In-Net OR
               FD-INFile-Patient-Out-Net
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               SET WS-INFile-InValid TO TRUE
               DISPLAY "Patient Network was not valid: "
@@ -547,7 +547,7 @@
               ADD +1 TO FD-INFile-Record-Cnt
            ELSE
               IF WS-INFile-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 5000-Read-INFILE"
                  DISPLAY "Read INFILE Failed."

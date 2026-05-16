@@ -1,8 +1,7 @@
       *-----------------------
        IDENTIFICATION DIVISION.
       *-----------------------
-       PROGRAM-ID.    CBL0007
-       AUTHOR.        Otto B. Boolean.
+       PROGRAM-ID.    CBL0007.
       *--------------------
        ENVIRONMENT DIVISION.
       *--------------------

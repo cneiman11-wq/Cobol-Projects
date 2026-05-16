@@ -110,7 +110,7 @@
       *       paragraph.
        2110-Process-INFile-Record.
            IF INFile-Cust-State = "Illinois" OR "New York"
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               MOVE INFile-Customer-Record TO
                  SORTFile-Customer-Record
@@ -145,7 +145,7 @@
               ADD +1 TO FD-INFile-Record-Cnt
            ELSE
               IF WS-INFile-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 5000-Read-INFile"
                  DISPLAY "Read INFile Failed."
@@ -173,7 +173,7 @@
               ADD +1 TO SD-SORTFile-Record-Cnt
            ELSE
               IF WS-SORTFile-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 8000-Return-SortFile"
                  DISPLAY "Return SORTFile Failed."

@@ -531,7 +531,7 @@
 
        2181-Validate-Account-Number.
            IF RFP-Artist-Acct-No IS NUMERIC
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               SET WS-RFP-Invalid TO TRUE
               ADD +1 TO WS-RFP-Err-Account-Number
@@ -542,7 +542,7 @@
            IF RFP-Artist-Musical-Genre =
               "ROCK" OR "JAZZ" OR "FUSION" OR
               "FOLK" OR "CLASS" OR "CNTRY"
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               SET WS-RFP-Invalid TO TRUE
               ADD +1 TO WS-RFP-Err-Genre
@@ -552,7 +552,7 @@
        2183-Validate-Names.
            IF RFP-Musician-Lname > SPACES AND
               RFP-Musician-Fname > SPACES
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               SET WS-RFP-Invalid TO TRUE
               ADD +1 TO WS-RFP-Err-Names
@@ -563,7 +563,7 @@
            IF RFP-Musician-Instrument-Type =
               "DRUMS" OR "GUITAR" OR "BASS" OR
               "VOCALS" OR "KEYS" OR "PERC"
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               SET WS-RFP-Invalid TO TRUE
               ADD +1 TO WS-RFP-Err-Instrument-Type
@@ -573,7 +573,7 @@
        2185-Validate-Quality.
            IF RFP-Instrument-Quality =
               "U" OR "N" OR "P"
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               SET WS-RFP-Invalid TO TRUE
               ADD +1 TO WS-RFP-Err-Quality
@@ -583,7 +583,7 @@
        2186-Validate-Budget.
            IF RFP-Max-Musician-Budget-Amount >= 1000.00 AND
               RFP-Max-Musician-Budget-Amount <= 9999.99
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               SET WS-RFP-Invalid TO TRUE
               ADD +1 TO WS-RFP-Err-Budget
@@ -593,7 +593,7 @@
 
        2187-Validate-Ship-To.
            IF RFP-Ship-To = "IN" OR "OUT"
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               SET WS-RFP-Invalid TO TRUE
               ADD +1 TO WS-RFP-Err-Ship-To
@@ -620,7 +620,7 @@
                ADD 1 TO WS-RFPIN-Record-Cnt
            ELSE
               IF WS-RFPIN-EOF
-                 NEXT SENTENCE
+                 CONTINUE
               ELSE
                  DISPLAY "** ERROR **: 5100-Read-RFPIN"
                  DISPLAY "Read PFPIN Failed."
@@ -633,7 +633,7 @@
            WRITE PRP-Record.
            ADD +1 TO WS-Proposal-Record-Cnt.
            IF WS-Proposal-Okay
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               DISPLAY "** ERROR **"
               DISPLAY "WRITE PROPOSAL Failed."
@@ -700,7 +700,7 @@
            WRITE BRFP-Record.
            ADD +1 TO WS-BadRFP-Record-Cnt
            IF WS-BadRFP-Okay
-              NEXT SENTENCE
+              CONTINUE
            ELSE
               DISPLAY "** ERROR **"
               DISPLAY "WRITE Bad Proposal Failed."
