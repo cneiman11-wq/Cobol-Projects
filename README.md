@@ -35,3 +35,15 @@ ECBAP: This is the [Enterprise COBOL for Business Application Programming](https
 
 [Zowe](https://www.zowe.org/): From their site: "Zowe is an open source project created to host technologies that benefit the Z platform". 
 It's an API that allows you to interface with the Mainframe in a couple of different ways. It's kinda neat! 
+
+## Running app.js
+
+`app.js` is a Node.js script that prints the current date.
+
+Prerequisites: [Node.js](https://nodejs.org/) must be installed.
+
+To run it from the project root:
+
+```bash
+node app.js
+```  
