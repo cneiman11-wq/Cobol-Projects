@@ -1,31 +1,34 @@
-        IDENTIFICATION DIVISION.
-        PROGRAM-ID. base_ibm_cics.
-        DATA DIVISION.
-        WORKING-STORAGE SECTION.
-        01 OUT-MSG.
-         02 FILLER PIC X(6) VALUE "Hello ".
-         02 MSG    PIC X(20).
-        01 INP-MSG PIC X(20) VALUE "What is your name? ".
-        PROCEDURE DIVISION.
-        PARA1.
-            EXEC CICS
-                 SEND FROM(INP-MSG)
-                 ERASE
-            END-EXEC
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. base_ibm_cics.
+       AUTHOR. AUTHOR-NAME.
+       DATE-WRITTEN. YYYY-MM-DD.
+       DATE-COMPILED.
 
-            EXEC CICS
-                 RECEIVE INTO (MSG)
-            END-EXEC
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01 OUT-MSG.
+        02 FILLER PIC X(6) VALUE "Hello ".
+        02 MSG    PIC X(20).
+       01 INP-MSG PIC X(20) VALUE "What is your name? ".
 
-       *
-            EXEC CICS
-                 SEND FROM (OUT-MSG)
-                 ERASE
-            END-EXEC
+       PROCEDURE DIVISION.
+       PARA1.
+           EXEC CICS
+                SEND FROM(INP-MSG)
+                ERASE
+           END-EXEC
 
-            EXEC CICS
-                 RETURN
-            END-EXEC.
+           EXEC CICS
+                RECEIVE INTO (MSG)
+           END-EXEC
 
-       *
-        END PROGRAM base_ibm_cics.
+           EXEC CICS
+                SEND FROM (OUT-MSG)
+                ERASE
+           END-EXEC
+
+           EXEC CICS
+                RETURN
+           END-EXEC.
+
+       END PROGRAM base_ibm_cics.

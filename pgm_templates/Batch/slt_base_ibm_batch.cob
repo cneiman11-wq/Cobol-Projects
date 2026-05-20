@@ -1,22 +1,36 @@
        IDENTIFICATION DIVISION.
        PROGRAM-ID. PGM-NAME.
-       AUTHOR. DAVID.
-       INSTALLATION. where.
-       DATE-WRITTEN. dd/mm/yyyy.
-       DATE-COMPILED.dd/mm/yyyy.
+       AUTHOR. AUTHOR-NAME.
+       DATE-WRITTEN. YYYY-MM-DD.
+       DATE-COMPILED.
+
        ENVIRONMENT DIVISION.
        CONFIGURATION SECTION.
-       SOURCE-COMPUTER. PC.
-       OBJECT-COMPUTER. PC.
-       SPECIAL-NAMES.
+       SOURCE-COMPUTER. IBM-SYSTEM.
+       OBJECT-COMPUTER. IBM-SYSTEM.
+
        INPUT-OUTPUT SECTION.
        FILE-CONTROL.
-       DATA DIVISION.
-        FILE SECTION.
-        WORKING-STORAGE SECTION.
-       PROCEDURE DIVISION.
-        main-processing SECTION.
-         mainline-paragraph.
 
-             STOP RUN.
-       END PROGRAM base_ibm.
+       DATA DIVISION.
+       FILE SECTION.
+
+       WORKING-STORAGE SECTION.
+
+       PROCEDURE DIVISION.
+       0000-MAINLINE.
+           PERFORM 1000-BOJ.
+           PERFORM 2000-PROCESS.
+           PERFORM 3000-EOJ.
+           GOBACK.
+
+       1000-BOJ.
+           CONTINUE.
+
+       2000-PROCESS.
+           CONTINUE.
+
+       3000-EOJ.
+           CONTINUE.
+
+       END PROGRAM PGM-NAME.

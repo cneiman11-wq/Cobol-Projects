@@ -1,6 +1,8 @@
-       program-id. base_mf_min.
-       procedure division.
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. base_mf_min.
 
-           goback.
+       PROCEDURE DIVISION.
+       0000-Mainline.
+           GOBACK.
 
-       end program base_mf_min.
+       END PROGRAM base_mf_min.

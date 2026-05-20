@@ -1,13 +1,29 @@
-       program-id. base_mf.
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. base_mf.
+       AUTHOR. AUTHOR-NAME.
+       DATE-WRITTEN. YYYY-MM-DD.
+       DATE-COMPILED.
 
-       environment division.
-       configuration section.
+       ENVIRONMENT DIVISION.
+       CONFIGURATION SECTION.
 
-       data division.
-       working-storage section.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
 
-       procedure division.
+       PROCEDURE DIVISION.
+       0000-Mainline.
+           PERFORM 1000-BOJ.
+           PERFORM 2000-Process.
+           PERFORM 3000-EOJ.
+           GOBACK.
 
-           goback.
+       1000-BOJ.
+           CONTINUE.
 
-       end program base_mf.
+       2000-Process.
+           CONTINUE.
+
+       3000-EOJ.
+           CONTINUE.
+
+       END PROGRAM base_mf.
