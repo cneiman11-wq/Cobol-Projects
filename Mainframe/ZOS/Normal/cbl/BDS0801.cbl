@@ -41,7 +41,7 @@
            PERFORM 1000-BOJ.
            PERFORM 2000-Process.
            PERFORM 3000-EOJ.
-           STOP RUN.
+           GOBACK.
 
        1000-BOJ.
            OPEN INPUT Shop-File
@@ -51,7 +51,7 @@
            IF NOT SF-Header
                DISPLAY "*** ERROR ***" " First Record not HEADER."
                PERFORM 3000-EOJ
-               STOP RUN
+               GOBACK
            END-IF.
 
        2000-Process.

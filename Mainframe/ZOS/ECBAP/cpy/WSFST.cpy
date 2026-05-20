@@ -1,10 +1,15 @@
-      * Copybook wsfst
-      * Basic use
-      * Create 01
-      * 01  WS-FILE-STATUS.
-      * replace tag with file name designator.
-
-           12 WS-:tag:-Status            pic x(2).
-              88 WS-:tag:-EOF            value "10".
-              88 WS-:tag:-Good           value "00".
-              88 WS-:tag:-Okay           values "00" "10".
+      * Copybook WSFST - File Status Tracking
+      * Version: 2.0
+      * Cross-platform: gnuCOBOL, z/OS, MVS
+      *
+      * Usage:
+      *   01  WS-FILE-STATUS.
+      *       COPY WSFST REPLACING ==:tag:== BY ==MyFile==.
+      *
+      * Provides standard file status fields and 88-level conditions
+      * for consistent EOF and status checking across all programs.
+      *
+           12 WS-:tag:-Status            PIC X(2).
+              88 WS-:tag:-EOF            VALUE "10".
+              88 WS-:tag:-Good           VALUE "00".
+              88 WS-:tag:-Okay           VALUES "00" "10".

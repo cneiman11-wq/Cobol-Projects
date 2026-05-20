@@ -1,4 +1,10 @@
-      * Copybook CLAIMREC
+      * Copybook CLAIMREC - Insurance Claim Record Layout
+      * Version: 2.0
+      * Cross-platform: gnuCOBOL, z/OS, MVS
+      *
+      * Usage:
+      *   COPY CLAIMREC.
+      *
        01  Claim-Record.
            12 Insured-Details.
               15 Insured-Policy-No        PIC 9(07).

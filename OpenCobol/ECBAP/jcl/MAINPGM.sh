@@ -33,5 +33,5 @@ if [ "$?" -eq 0 ]; then
     export LD_LIBRARY_PATH="$LOADLIB"
     ../bin/$PGM.exe
 else
-    echo "Complier Return code not ZERO."
+    echo "Compiler Return code not ZERO."
 fi

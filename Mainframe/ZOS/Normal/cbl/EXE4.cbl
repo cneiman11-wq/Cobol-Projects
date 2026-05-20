@@ -112,7 +112,7 @@
            CLOSE MyWaether  .
 ​
 ​
-           STOP RUN.
+           GOBACK.
 ​
        READ-RECORD.
            READ MyWaetherCSV 

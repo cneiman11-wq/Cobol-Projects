@@ -47,7 +47,7 @@
            PERFORM 1000-Begin-Job.
            PERFORM 2000-Process.
            PERFORM 3000-End-Job.
-           STOP RUN.
+           GOBACK.
 
        1000-Begin-Job.
            OPEN INPUT GadgetStockFile.

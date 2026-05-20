@@ -12,5 +12,5 @@
        PROCEDURE DIVISION.
        MAIN-PROCEDURE.
             DISPLAY "Hello world"
-            STOP RUN.
+            GOBACK.
        END PROGRAM SmallestProgram.
