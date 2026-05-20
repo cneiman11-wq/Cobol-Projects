@@ -1,3 +1,10 @@
+      * Copybook PATIENT - Hospital Patient Record Layout
+      * Version: 2.0
+      * Cross-platform: gnuCOBOL, z/OS, MVS
+      *
+      * Usage:
+      *   COPY PATIENT REPLACING ==:tag:== BY ==IN==.
+      *
        01  FD-:tag:-Patient-Record.
            05 FD-:tag:-Patient-Num  PIC 9(5).
            05 FD-:tag:-Patient-NAME.

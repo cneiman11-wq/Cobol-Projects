@@ -1,3 +1,10 @@
+      * Copybook STATETBL - US State Reference Table
+      * Version: 2.0
+      * Cross-platform: gnuCOBOL, z/OS, MVS
+      *
+      * Each entry: State Name (21) + Abbreviation (6) + Code (2) = 30
+      * 51 entries (50 states + DC)
+      *
            12 FILLER          PIC X(30) VALUE
            'Alaska               Alaska AK'.
            12 FILLER          PIC X(30) VALUE
