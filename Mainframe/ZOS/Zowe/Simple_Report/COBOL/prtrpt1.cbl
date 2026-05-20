@@ -81,7 +81,7 @@
            PERFORM 1000-Begin-Job.
            PERFORM 2000-Process.
            PERFORM 3000-End-Job.
-           STOP RUN.
+           GOBACK.
 
        1000-Begin-Job.
            PERFORM 1010-Open-Report.
@@ -162,4 +162,4 @@
            WRITE PrintLine FROM Abnormal-Line AFTER ADVANCING PAGE.
            CLOSE MemberFile
                  MembershipReport.
-           STOP RUN.
+           GOBACK.

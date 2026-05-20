@@ -10,4 +10,4 @@
        MAIN.
            COMPUTE NUM-C = ((NUM-A / 100) - (NUM-B / 100)) * 100
            DISPLAY 'NUM-C IS ' NUM-C
-           STOP RUN.
+           GOBACK.

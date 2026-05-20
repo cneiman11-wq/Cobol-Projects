@@ -55,7 +55,7 @@
            PERFORM 1000-BOJ.
            PERFORM 2000-Process.
            PERFORM 3000-EOJ.
-           STOP RUN.
+           GOBACK.
 
        1000-BOJ.
            OPEN INPUT Shop-File.

@@ -45,4 +45,4 @@
 
        3000-EOJ.
            CLOSE EmployeeFile.
-           STOP RUN.
+           GOBACK.

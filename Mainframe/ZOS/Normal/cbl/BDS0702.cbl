@@ -48,5 +48,5 @@
 
        3000-EOJ.
            CLOSE EMPFILE.
-           STOP RUN.
+           GOBACK.
 

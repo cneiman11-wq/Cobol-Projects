@@ -135,7 +135,7 @@
            END-PERFORM
 
            CLOSE MasterStockFile, TransactionFile, NewStockFile
-           STOP RUN.
+           GOBACK.
 
        ChooseNextKey.
            IF GadgetID-TF < GadgetID-MF

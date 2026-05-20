@@ -35,4 +35,4 @@
                END-READ
            END-PERFORM
            CLOSE EmployeeFile
-           STOP RUN.
+           GOBACK.
